@@ -371,4 +371,35 @@ if (appointmentForm) {
 
     });
 
-}
+} 
+  document.addEventListener("DOMContentLoaded", () => {
+    const ctaSection = document.querySelector(".cta-parallax-section");
+    const ctaBg = document.querySelector(".cta-parallax-bg");
+
+    if (ctaSection && ctaBg) {
+      let ticking = false;
+
+      function updateParallax() {
+        const rect = ctaSection.getBoundingClientRect();
+        const windowHeight = window.innerHeight;
+
+        if (rect.top < windowHeight && rect.bottom > 0) {
+          // Moves the background smoothly relative to scroll position
+          const yOffset = (windowHeight / 2 - (rect.top + rect.height / 2)) * 0.25;
+          ctaBg.style.transform = `translate3d(0, ${yOffset}px, 0)`;
+        }
+        ticking = false;
+      }
+
+      window.addEventListener("scroll", () => {
+        if (!ticking) {
+          requestAnimationFrame(updateParallax);
+          ticking = true;
+        }
+      }, { passive: true });
+
+      updateParallax();
+    }
+  });
+
+
