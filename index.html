@@ -184,14 +184,12 @@
       <!-- Logo -->
       <a href="index.html" class="flex items-center gap-2.5">
 
-        <div class="w-9 h-9  flex items-center justify-center shadow-lg">
-          <img src="nefer.png" width="40" height="40">
-           
-          </svg>
+        <div class="w-9 h-9 flex items-center justify-center shadow-lg">
+          <img src="nefer.png" alt="THE NEFER Logo" width="40" height="40">
         </div>
 
         <div>
-          <div class="font-heading font-800 text-lg leading-tight text-slate-900">
+          <div class="font-heading font-extrabold text-lg leading-tight text-slate-900">
             THE NEFER
           </div>
           <div class="text-xs text-slate-600 leading-none">
@@ -200,7 +198,6 @@
         </div>
 
       </a>
-
 
       <!-- Desktop Nav -->
       <div class="hidden lg:flex items-center gap-8">
@@ -215,14 +212,16 @@
 
       </div>
 
-
       <!-- Right Actions -->
       <div class="flex items-center gap-3">
 
-      <a href="https://wa.me/923200339534" target="_blank" class="hidden lg:flex btn-primary text-sm py-2.5 px-5">
+        <!-- Desktop WhatsApp CTA (Now properly closed!) -->
+        <a href="https://wa.me/923200339534" target="_blank" rel="noopener noreferrer" class="hidden lg:inline-flex items-center gap-2 btn-primary text-sm py-2.5 px-5">
+          Start Your Project
+        </a>
 
-        <!-- Mobile Menu Toggle -->
-        <button id="mobile-menu-btn" class="lg:hidden p-2 text-slate-600 hover:text-white">
+        <!-- Mobile Menu Toggle (Now visible on mobile!) -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" class="lg:hidden p-2 text-slate-700 hover:text-slate-900">
           <i data-lucide="menu" class="w-6 h-6" id="menu-open"></i>
           <i data-lucide="x" class="w-6 h-6 hidden" id="menu-close"></i>
         </button>
@@ -231,7 +230,6 @@
 
     </div>
   </div>
-
 
   <!-- Mobile Menu -->
   <div id="mobile-menu" class="hidden lg:hidden bg-slate-900 border-t border-white/10">
@@ -246,14 +244,15 @@
       <a href="blog-detail.html" class="nav-link text-slate-200 py-2.5 text-sm font-medium">Insights</a>
       <a href="inquiry.html" class="nav-link text-slate-200 py-2.5 text-sm font-medium">Contact</a>
 
-      <a href="https://wa.me/923200339534" class="btn-primary mt-3 w-full inline-flex items-center gap-2">
-            Start Your Project
+      <a href="https://wa.me/923200339534" target="_blank" rel="noopener noreferrer" class="btn-primary mt-3 w-full inline-flex items-center justify-center gap-2">
+        Start Your Project
       </a>
 
     </div>
   </div>
 
 </nav>
+
 
 
 <!-- ===================== HERO ===================== -->
