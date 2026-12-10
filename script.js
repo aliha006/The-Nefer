@@ -150,50 +150,44 @@ const counterObserver = new IntersectionObserver((entries) => {
 document.querySelectorAll('[data-count]').forEach(el => counterObserver.observe(el));
 
 // ---- TESTIMONIAL SLIDER ----
-const track = document.getElementById('testimonial-track');
-if (track) {
+const stage = document.querySelector('.testimonial-stage');
 
-  const slides = track.querySelectorAll('.slide');
-  const dotsContainer = document.getElementById('slider-dots');
+if (stage) {
+  const slides = stage.querySelectorAll('.testimonial-slide');
+  const dots = document.querySelectorAll('.testimonial-dot');
   let currentSlide = 0;
-  let slidesPerView = window.innerWidth >= 1024 ? 3 : window.innerWidth >= 768 ? 2 : 1;
 
-  function updateSlider() {
-    slidesPerView = window.innerWidth >= 1024 ? 3 : window.innerWidth >= 768 ? 2 : 1;
-    const offset = currentSlide * (100 / slidesPerView);
-    track.style.transform = `translateX(-${offset}%)`;
-    dotsContainer.querySelectorAll('button').forEach((d, i) => {
-      d.classList.toggle('bg-red-600', i === currentSlide);
-      d.classList.toggle('bg-gray-300', i !== currentSlide);
-      d.classList.toggle('w-6', i === currentSlide);
-      d.classList.toggle('w-2.5', i !== currentSlide);
+  function showSlide(index) {
+    slides.forEach((slide, i) => {
+      slide.classList.toggle('active', i === index);
     });
+    dots.forEach((dot, i) => {
+      dot.classList.toggle('active', i === index);
+    });
+    currentSlide = index;
   }
 
-  const totalSlides = Math.ceil(slides.length / (window.innerWidth >= 1024 ? 3 : window.innerWidth >= 768 ? 2 : 1));
-  for (let i = 0; i < slides.length; i++) {
-    const dot = document.createElement('button');
-    dot.className = `h-2.5 rounded-full transition-all ${i === 0 ? 'bg-red-600 w-6' : 'bg-gray-300 dark:bg-slate-600 w-2.5'}`;
-    dot.addEventListener('click', () => { currentSlide = i; updateSlider(); });
-    dotsContainer.appendChild(dot);
-  }
-
-  document.getElementById('slide-prev').addEventListener('click', () => {
-    currentSlide = Math.max(0, currentSlide - 1);
-    updateSlider();
-  });
-  document.getElementById('slide-next').addEventListener('click', () => {
-    currentSlide = Math.min(slides.length - 1, currentSlide + 1);
-    updateSlider();
+  // Click on indicator dots
+  dots.forEach((dot, index) => {
+    dot.addEventListener('click', () => {
+      showSlide(index);
+      resetAutoPlay();
+    });
   });
 
-  window.addEventListener('resize', updateSlider);
-
-  // Auto-play slider
-  setInterval(() => {
-    currentSlide = currentSlide >= slides.length - slidesPerView ? 0 : currentSlide + 1;
-    updateSlider();
+  // Auto-play every 5 seconds
+  let autoPlay = setInterval(() => {
+    const nextSlide = (currentSlide + 1) % slides.length;
+    showSlide(nextSlide);
   }, 5000);
+
+  function resetAutoPlay() {
+    clearInterval(autoPlay);
+    autoPlay = setInterval(() => {
+      const nextSlide = (currentSlide + 1) % slides.length;
+      showSlide(nextSlide);
+    }, 5000);
+  }
 }
 
 // ---- THE NEFER FORM SUBMISSION ----
