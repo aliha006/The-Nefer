@@ -1405,7 +1405,15 @@ footer {
         min-height: auto;
         padding: 32px 25px;
     }
-
+/* Fix THE NEFER navbar logo color on mobile */
+@media (max-width: 768px) {
+    #logo-text,
+    #logo-text span,
+    #logo-text * {
+        color: #3D3B3A !important;
+        -webkit-text-fill-color: #3D3B3A !important;
+    }
+}
     .nefer-info-description {
         margin-bottom: 25px;
     }
