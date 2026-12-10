@@ -1712,3 +1712,24 @@ footer {
         display: none !important;
     }
 }
+/* =========================================
+   FIX H3 HEADINGS ON MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+    h3 {
+        color: #3D3B3A !important;
+        -webkit-text-fill-color: #3D3B3A !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+}
+/* Fix THE NEFER navbar logo color on mobile */
+@media (max-width: 768px) {
+    #logo-text,
+    #logo-text span,
+    #logo-text * {
+        color: #3D3B3A !important;
+        -webkit-text-fill-color: #3D3B3A !important;
+    }
+}
