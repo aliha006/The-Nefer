@@ -259,19 +259,19 @@
 
 
 <!-- ===================== HERO ===================== -->
-<section id="home" class="hero-section flex items-center justify-center relative pt-4">
+<section id="home" class="hero-section flex items-center justify-center relative pt-4 overflow-hidden">
 
- <!-- Background Image Decoration -->
-<div class="absolute inset-0 z-0 pointer-events-none">
-  <img
-    src="bg hero.webp"
-    alt=""
-    class="w-full h-full object-cover opacity-[0.12]">
-  <div class="absolute inset-0 bg-slate-950/90"></div>
-</div>
+  <!-- Background Image Decoration -->
+  <div class="absolute inset-0 z-0 pointer-events-none">
+    <img
+      src="bg hero.webp"
+      alt=""
+      class="w-full h-full object-cover opacity-35">
+    <!-- Charcoal gradient overlay: stronger on mobile for readability, lighter on right side for desktop -->
+    <div class="absolute inset-0 bg-gradient-to-b from-[#252423]/95 via-[#252423]/85 to-[#252423]/95 lg:bg-gradient-to-r lg:from-[#252423]/95 lg:via-[#252423]/80 lg:to-[#252423]/55"></div>
+  </div>
 
-
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-28 lg:py-26 relative z-10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-28 relative z-10">
 
     <div class="grid lg:grid-cols-2 gap-12 items-center">
 
@@ -298,110 +298,83 @@
 
         </div>
 
+        <!-- Main Heading -->
+        <h1 class="font-heading font-extrabold text-4xl lg:text-5xl text-white leading-tight mb-6"
+            data-aos="fade-up" data-aos-delay="100">
+          Digital Solutions That
+          <br />
+          <span class="text-red-400">Bring Ideas to Life.</span>
+        </h1>
 
-     <!-- Main Heading -->
+        <!-- Description -->
+        <p class="text-slate-200 text-lg leading-relaxed mb-8 max-w-lg"
+            data-aos="fade-up" data-aos-delay="200">
+          We help businesses build a stronger digital presence through web development, digital marketing, SEO, branding and creative digital solutions.
+        </p>
 
-<h1 class="font-heading font-extrabold text-4xl lg:text-5xl text-[#3D3B3A] leading-tight mb-6"
-    data-aos="fade-up" data-aos-delay="100">
-
-    Digital Solutions That
-    <br />
-    <span class="text-[#3D3B3A]">Bring Ideas to Life.</span>
-</h1>
-
-
-</h1>
-
-<!-- Description -->
-<p class="text-slate-300 text-lg leading-relaxed mb-8 max-w-lg"
-    data-aos="fade-up" data-aos-delay="200">
-
-    We help businesses build a stronger digital presence through web development, digital marketing, SEO, branding and creative digital solutions.
-
-</p>
-
-
-        <!-- Buttons -->
-        <div class="flex flex-wrap gap-4 mb-10"
-          data-aos="fade-up" data-aos-delay="300">
-<!-- Social Media Icons -->
-<div class="social-container">
-
-    <ul class="social-icons">
-
-        <li>
-            <a href="https://www.instagram.com/nefer.info?dmpr=MzE2cmkxbzR2Zmpu" rel="noopener noreferrer" target="_blank">
-                <i class="fa fa-instagram"></i>
-            </a>
-        </li>
-
-        <li>
-            <a href="https://www.facebook.com/share/1CoPsgaD31/"rel="noopener noreferrer" target="_blank">
-                <i class="fa fa-facebook"></i>
-            </a>
-        </li>
-
-        <li>
-            <a href="https://www.linkedin.com/in/the-nefer-12b089454?utm_source=share_via&utm_content=profile&utm_medium=member_android" rel="noopener noreferrer"target="_blank">
-<i class="fa fa-linkedin" aria-hidden="true"></i>
-            </a>
-        </li>
-
-    </ul>
-
-</div>
+        <!-- Social Media Icons -->
+        <div class="flex flex-wrap gap-4 mb-10" data-aos="fade-up" data-aos-delay="300">
+          <div class="social-container">
+            <ul class="social-icons">
+              <li>
+                <a href="https://www.instagram.com/nefer.info?dmpr=MzE2cmkxbzR2Zmpu" rel="noopener noreferrer" target="_blank">
+                  <i class="fa fa-instagram"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.facebook.com/share/1CoPsgaD31/" rel="noopener noreferrer" target="_blank">
+                  <i class="fa fa-facebook"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/the-nefer-12b089454?utm_source=share_via&utm_content=profile&utm_medium=member_android" rel="noopener noreferrer" target="_blank">
+                  <i class="fa fa-linkedin" aria-hidden="true"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
 
         <!-- Highlights -->
-        <div class="flex flex-wrap gap-8" data-aos="fade-up" data-aos-delay="400">
+        <div class="flex flex-wrap gap-6 sm:gap-8" data-aos="fade-up" data-aos-delay="400">
 
           <div>
             <div class="font-heading font-bold text-3xl text-white">01</div>
-            <div class="text-slate-400 text-sm">Creative Strategy</div>
+            <div class="text-slate-300 text-sm">Creative Strategy</div>
           </div>
 
-          <div class="border-l border-white/20 pl-8">
+          <div class="border-l border-white/20 pl-6 sm:pl-8">
             <div class="font-heading font-bold text-3xl text-white">02</div>
-            <div class="text-slate-400 text-sm">Digital Solutions</div>
+            <div class="text-slate-300 text-sm">Digital Solutions</div>
           </div>
 
-          <div class="border-l border-white/20 pl-8">
+          <div class="border-l border-white/20 pl-6 sm:pl-8">
             <div class="font-heading font-bold text-3xl text-white">03</div>
-            <div class="text-slate-400 text-sm">Business Growth</div>
+            <div class="text-slate-300 text-sm">Business Growth</div>
           </div>
 
         </div>
 
       </div>
 
-
       <!-- Right: Digital Image -->
       <div class="hidden lg:flex justify-center relative"
         data-aos="fade-left" data-aos-delay="200">
-
         <div class="relative">
-
-         
-
-
-         
-
         </div>
       </div>
 
     </div>
   </div>
 
-
   <!-- Scroll Indicator -->
-  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 hidden md:flex flex-col items-center gap-2 text-slate-400 text-xs">
-
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 hidden md:flex flex-col items-center gap-2 text-slate-300 text-xs">
     <span>Explore THE NEFER</span>
-
-    <div class="w-px h-12 bg-gradient-to-b from-slate-400 to-transparent"></div>
-
+    <div class="w-px h-12 bg-gradient-to-b from-slate-300 to-transparent"></div>
   </div>
 
 </section>
+
 
  <!-- ===================== ABOUT THE NEFER ===================== -->
 <section id="about" class="section-padding bg-slate-50 dark:bg-slate-800">
