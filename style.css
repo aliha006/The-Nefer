@@ -1527,18 +1527,20 @@ footer {
     align-items: center;
     justify-content: center;
     isolation: isolate;
+    overflow: hidden;
 }
 
 /* Background Image */
 
 .cta-parallax-bg {
     position: absolute;
-    inset: 0;
-    background-image: url('simplified\ version.png');
+    inset: -20% 0; /* Extra top/bottom room so edges never show while scrolling */
+    background-image: url('favicon.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    background-attachment: fixed;
+    background-attachment: scroll;
+    will-change: transform;
     z-index: -2;
 }
 
@@ -1556,13 +1558,9 @@ footer {
     z-index: -1;
 }
 
-/* Mobile Parallax Fix */
+/* Mobile Spacing */
 
 @media (max-width: 768px) {
-    .cta-parallax-bg {
-        background-attachment: scroll;
-    }
-
     .cta-parallax-section {
         padding: 90px 20px;
     }
@@ -1690,46 +1688,4 @@ footer {
     color: #ffffff !important;
 }
 
-/* =========================================
-   FIX THE NEFER LOGO TEXT ON MOBILE
-=============================,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,============ */
 
-@media (max-width: 768px) {
-    #logo-text,
-    #logo-text span,
-    #logo-text * {
-        color: #3D3B3A !important;
-        -webkit-text-fill-color: #3D3B3A !important;
-        opacity: 1 !important;
-        visibility: visible !important;
-    }
-}
-
-/* Keep navigation CTA hidden on mobile */
-
-@media (max-width: 767px) {
-    #navbar .btn-primary.hidden {
-        display: none !important;
-    }
-}
-/* =========================================
-   FIX H3 HEADINGS ON MOBILE
-========================================= */
-
-@media (max-width: 768px) {
-    h3 {
-        color: #3D3B3A !important;
-        -webkit-text-fill-color: #3D3B3A !important;
-        opacity: 1 !important;
-        visibility: visible !important;
-    }
-}
-/* Fix THE NEFER navbar logo color on mobile */
-@media (max-width: 768px) {
-    #logo-text,
-    #logo-text span,
-    #logo-text * {
-        color: #3D3B3A !important;
-        -webkit-text-fill-color: #3D3B3A !important;
-    }
-}
