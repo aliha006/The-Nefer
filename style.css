@@ -1687,5 +1687,15 @@ footer {
 #mobile-menu .btn-primary-dark {
     color: #ffffff !important;
 }
+/* FIX: Hide desktop project button on mobile and tablet */
+@media (max-width: 1023px) {
+    #navbar .desktop-project-cta {
+        display: none !important;
+    }
+}
 
+/* Keep mobile menu hidden until hamburger is clicked */
+#mobile-menu.hidden {
+    display: none !important;
+}
 
